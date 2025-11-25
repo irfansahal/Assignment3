@@ -8,4 +8,4 @@
 
 [ Live url](https://luminous-daifuku-1b2db4.netlify.app/) ;
 
-I have added a background video to my home page 
+I have added a background video to my home page and there are also other three pages.
